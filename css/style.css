@@ -134,3 +134,6 @@ figure{margin:0}
 .wings-logo{height:150px;width:auto;background:#fff;padding:12px 18px}
 .wings-head .ph.logo,.vac-head .ph.logo{min-height:150px}
 @media(max-width:560px){.brand img{height:34px}.vac-logo,.wings-logo{height:110px}}
+
+.clink{color:var(--gold);text-decoration:none;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.clink:hover{border-bottom-color:var(--gold)}
